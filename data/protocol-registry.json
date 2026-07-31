@@ -1,0 +1,29 @@
+[
+  {
+    "Object": "Terra-Gaia planetary structure",
+    "ID": "COSM-001",
+    "Domain": "Cosmological architecture",
+    "Status": "PROVISIONAL",
+    "Notes": "Base planetary framework. Awaiting final layered cosmology confirmation.",
+    "Ratification Source": null,
+    "Last Updated": "2026-07-31"
+  },
+  {
+    "Object": "Placeholder: primary protagonist",
+    "ID": "CHAR-001",
+    "Domain": "Character canon",
+    "Status": "REQUIRES RATIFICATION",
+    "Notes": "Character outline drafted. Needs review before provisional use.",
+    "Ratification Source": null,
+    "Last Updated": "2026-07-31"
+  },
+  {
+    "Object": "Protocol Registry schema",
+    "ID": "GOV-001",
+    "Domain": "Governance and infrastructure",
+    "Status": "CONFIRMED",
+    "Notes": "Registry schema ratified with 7 properties: Object, ID, Domain, Status, Notes, Ratification Source, Last Updated.",
+    "Ratification Source": "Ratified by Nashonda, 2026-07-31",
+    "Last Updated": "2026-07-31"
+  }
+]
