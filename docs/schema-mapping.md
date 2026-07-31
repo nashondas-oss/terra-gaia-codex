@@ -20,6 +20,7 @@ This document describes the property mapping between the Notion Protocol Registr
 | `Notes` | Notes | `Notes` | Rich Text | Free-form context and rationale |
 | `Ratification Source` | Ratification Source | `Ratification Source` | Rich Text | Traceable ratification reference; `null` if not yet ratified |
 | `Last Updated` | Last Updated | `Last Updated` | Date | ISO date string (`YYYY-MM-DD`) |
+| `GitHub Issue` | GitHub Issue | `GitHub Issue` | Relation | Links to the GitHub Issues database (`07e2cdb0-9bb1-4921-9a62-4f1644abbf7e`). Dual relation: the GitHub Issues database has a synced `Registry Entries` property. |
 
 ## Select Options
 

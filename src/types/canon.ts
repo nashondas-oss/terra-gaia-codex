@@ -24,6 +24,7 @@ export interface ProtocolObject {
   Notes: string;                           // Text property
   "Ratification Source": string | null;    // Text property
   "Last Updated": string;                  // Date property (ISO date string YYYY-MM-DD)
+  "GitHub Issue": string[] | null;          // Relation property (array of Notion page IDs/URLs)
 }
 
 export interface ProtocolRegistry {
@@ -42,6 +43,7 @@ export const NOTION_PROPERTY_MAP: Record<string, keyof ProtocolObject> = {
   Notes: "Notes",
   "Ratification Source": "Ratification Source",
   "Last Updated": "Last Updated",
+  "GitHub Issue": "GitHub Issue",
 };
 
 /**

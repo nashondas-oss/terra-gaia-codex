@@ -6,7 +6,8 @@
     "Status": "PROVISIONAL",
     "Notes": "Base planetary framework. Awaiting final layered cosmology confirmation.",
     "Ratification Source": null,
-    "Last Updated": "2026-07-31"
+    "Last Updated": "2026-07-31",
+    "GitHub Issue": null
   },
   {
     "Object": "Placeholder: primary protagonist",
@@ -15,7 +16,8 @@
     "Status": "REQUIRES RATIFICATION",
     "Notes": "Character outline drafted. Needs review before provisional use.",
     "Ratification Source": null,
-    "Last Updated": "2026-07-31"
+    "Last Updated": "2026-07-31",
+    "GitHub Issue": null
   },
   {
     "Object": "Protocol Registry schema",
@@ -24,6 +26,7 @@
     "Status": "CONFIRMED",
     "Notes": "Registry schema ratified with 7 properties: Object, ID, Domain, Status, Notes, Ratification Source, Last Updated.",
     "Ratification Source": "Ratified by Nashonda, 2026-07-31",
-    "Last Updated": "2026-07-31"
+    "Last Updated": "2026-07-31",
+    "GitHub Issue": ["https://github.com/nashondas-oss/terra-gaia-codex/issues/1"]
   }
 ]
