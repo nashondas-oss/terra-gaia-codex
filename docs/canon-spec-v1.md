@@ -1,3 +1,7 @@
+> **Canon Status: UNKNOWN / QUARANTINED**
+> This file was synced from Notion to GitHub via a connector action that did not pass the GOV-EGR-001 Egress Gate. It does not inherit canonical status from its Notion source. Storage does not grant authority (EVENT-004). Persistence does not grant weight (EVENT-005). Pending Architect review.
+> **Event ID:** EXEC-2026-08-09-01 | **Logged:** 2026-08-09 (retroactive)
+
 # Terra-Gaia — Canon Spec v1.0 (Framework)
 
 > **Source:** Synced from Notion — [Canon Spec v1.0](https://app.notion.com/p/f19a85967c5d4f54a1b1da01b82218c7)
